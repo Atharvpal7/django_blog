@@ -32,6 +32,7 @@ ALLOWED_HOSTS = []
 
 INSTALLED_APPS = [
     'blog_main',
+    'blogs.apps.BlogsConfig',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -121,4 +122,5 @@ STATICFILES_DIRS = [
     'blog_main/static'
 ]
     
-
+MEDIA_URL = "/media/"
+MEDIA_ROOT  = BASE_DIR / "media"
